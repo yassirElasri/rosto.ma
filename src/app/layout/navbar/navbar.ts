@@ -1,23 +1,26 @@
+import { DOCUMENT } from '@angular/common';
 import {
   afterNextRender,
   ChangeDetectionStrategy,
   Component,
+  DestroyRef,
   ElementRef,
   Injector,
+  effect,
   inject,
   signal,
   viewChild,
 } from '@angular/core';
 import { Router, RouterLink, RouterLinkActive } from '@angular/router';
 import { NgIcon, provideIcons } from '@ng-icons/core';
-import { lucideSearch } from '@ng-icons/lucide';
+import { lucideSearch, lucideShoppingCart } from '@ng-icons/lucide';
 import { CartStore } from '../../core/services/cart.store';
 import { MenuSearchStore } from '../../core/services/menu-search.store';
 
 @Component({
   selector: 'rosto-navbar',
   imports: [RouterLink, RouterLinkActive, NgIcon],
-  providers: [provideIcons({ lucideSearch })],
+  providers: [provideIcons({ lucideSearch, lucideShoppingCart })],
   templateUrl: './navbar.html',
   styleUrl: './navbar.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -30,6 +33,8 @@ import { MenuSearchStore } from '../../core/services/menu-search.store';
 export class Navbar {
   private lastScrollY = 0;
   private readonly injector = inject(Injector);
+  private readonly document = inject(DOCUMENT);
+  private readonly destroyRef = inject(DestroyRef);
   private readonly router = inject(Router);
   private readonly searchControl = viewChild<ElementRef<HTMLElement>>('searchControl');
   private readonly searchInput = viewChild<ElementRef<HTMLInputElement>>('searchInput');
@@ -37,7 +42,28 @@ export class Navbar {
   readonly menuOpen = signal(false);
   readonly searchOpen = signal(false);
   readonly cart = inject(CartStore);
+  readonly cartBouncing = signal(false);
+  readonly cartBadgeHighlighted = signal(false);
   readonly menuSearch = inject(MenuSearchStore);
+  private previousCartCount = this.cart.itemCount();
+  private feedbackFrame = 0;
+  private feedbackTimer = 0;
+  private readonly cartCountFeedback = effect(() => {
+    const count = this.cart.itemCount();
+    if (count === this.previousCartCount) return;
+
+    this.previousCartCount = count;
+    this.animateCartFeedback();
+  });
+
+  constructor() {
+    const view = this.document.defaultView;
+    this.destroyRef.onDestroy(() => {
+      if (!view) return;
+      if (this.feedbackFrame) view.cancelAnimationFrame(this.feedbackFrame);
+      if (this.feedbackTimer) view.clearTimeout(this.feedbackTimer);
+    });
+  }
 
   handleScroll(): void {
     const scrollY = window.scrollY;
@@ -93,5 +119,25 @@ export class Navbar {
     ) {
       this.closeSearch();
     }
+  }
+
+  private animateCartFeedback(): void {
+    const view = this.document.defaultView;
+    if (!view) return;
+
+    if (this.feedbackFrame) view.cancelAnimationFrame(this.feedbackFrame);
+    if (this.feedbackTimer) view.clearTimeout(this.feedbackTimer);
+    this.cartBouncing.set(false);
+    this.cartBadgeHighlighted.set(false);
+    this.feedbackFrame = view.requestAnimationFrame(() => {
+      this.feedbackFrame = 0;
+      this.cartBouncing.set(true);
+      this.cartBadgeHighlighted.set(true);
+      this.feedbackTimer = view.setTimeout(() => {
+        this.cartBouncing.set(false);
+        this.cartBadgeHighlighted.set(false);
+        this.feedbackTimer = 0;
+      }, 520);
+    });
   }
 }

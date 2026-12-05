@@ -118,10 +118,6 @@ export class Menu {
     this.menuSearch.setQuery(value);
   }
 
-  addProduct(event: { product: MenuProduct; quantity: number }): void {
-    this.cart.addToCart(event.product, event.quantity);
-  }
-
   private normalize(value: string): string {
     return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('fr');
   }

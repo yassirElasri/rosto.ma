@@ -54,7 +54,6 @@
           <rosto-product-card
             [product]="product"
             [priority]="index < 3"
-            (add)="addProduct($event)"
           />
         }
       </div>
@@ -73,6 +72,6 @@
 
   <a class="mobile-cart-button" routerLink="/panier">
     <span>Voir mon panier ({{ cart.itemCount() }})</span>
-    <span aria-hidden="true">→</span>
+    <span data-cart-target aria-hidden="true">→</span>
   </a>
 </div>

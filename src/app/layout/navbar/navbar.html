@@ -38,6 +38,27 @@
           />
         </form>
       </div>
+      <a
+        class="mobile-cart-link"
+        routerLink="/panier"
+        [attr.aria-label]="'Panier, ' + cart.itemCount() + ' articles'"
+        (click)="closeMenu()"
+      >
+        <span class="cart-icon-target" data-cart-target>
+          <ng-icon
+            name="lucideShoppingCart"
+            size="19"
+            strokeWidth="1.8"
+            [class.is-bouncing]="cartBouncing()"
+            aria-hidden="true"
+          />
+        </span>
+        <span
+          class="cart-count"
+          [class.is-highlighted]="cartBadgeHighlighted()"
+          aria-live="polite"
+        >{{ cart.itemCount() }}</span>
+      </a>
       <button
         class="mobile-menu-toggle"
         type="button"
@@ -53,7 +74,21 @@
         <a routerLink="/contact" routerLinkActive="active" (click)="closeMenu()">Contact</a>
         <a class="cart-link" routerLink="/panier" routerLinkActive="active" (click)="closeMenu()">
           <span>Panier</span>
-          <span class="cart-count" aria-label="Articles dans le panier">{{ cart.itemCount() }}</span>
+          <span class="cart-icon-target" data-cart-target>
+            <ng-icon
+              name="lucideShoppingCart"
+              size="19"
+              strokeWidth="1.8"
+              [class.is-bouncing]="cartBouncing()"
+              aria-hidden="true"
+            />
+          </span>
+          <span
+            class="cart-count"
+            [class.is-highlighted]="cartBadgeHighlighted()"
+            aria-label="Articles dans le panier"
+            aria-live="polite"
+          >{{ cart.itemCount() }}</span>
         </a>
       </div>
     </div>
