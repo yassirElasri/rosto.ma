@@ -1,0 +1,12 @@
+{
+  "totalProductsFound": 43,
+  "imagesDownloaded": 43,
+  "newlyDownloadedThisRun": 0,
+  "remoteDownloads": 0,
+  "localImageCopies": 0,
+  "uploadedRootImagesCopied": 0,
+  "existingImagesReused": 43,
+  "duplicateProductsSkipped": 39,
+  "failedImageDownloads": 0,
+  "failures": []
+}

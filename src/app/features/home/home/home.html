@@ -1,0 +1,100 @@
+<div class="home-storefront">
+  <section class="order-hero" aria-labelledby="home-title">
+    <div class="order-hero-copy">
+      <p class="order-status"><span aria-hidden="true"></span> Ouvert · Livraison gratuite</p>
+      <h1 id="home-title">Qu’est-ce qui vous ferait plaisir&nbsp;?</h1>
+      <p>Vos favoris ROSTO, préparés à la commande et livrés chez vous.</p>
+      <a class="hero-menu-link" href="#home-menu">Voir le menu <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="order-hero-photo">
+      <img
+        [ngSrc]="heroImage"
+        width="640"
+        height="640"
+        priority
+        [alt]="heroProduct.name"
+        disableOptimizedSrcset
+      />
+      <figcaption>
+        <span>À découvrir</span>
+        <strong>{{ heroProduct.name }} <small>{{ heroProduct.price }} MAD</small></strong>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="order-menu" id="home-menu" aria-label="Menu ROSTO">
+    <nav class="home-categories" aria-label="Catégories du menu">
+      @for (category of categoryTabs; track category.id) {
+        <button
+          type="button"
+          class="home-category"
+          [class.selected]="activeCategory() === category.id"
+          [attr.aria-pressed]="activeCategory() === category.id"
+          (click)="selectCategory(category.id)"
+        >
+          {{ category.name }}
+        </button>
+      }
+    </nav>
+
+    <div class="home-products-heading">
+      <h2>{{ activeCategoryName() }}</h2>
+      <span>{{ visibleProducts().length }} articles</span>
+    </div>
+
+    @if (visibleProducts().length > 0) {
+      <div class="home-product-list">
+        @for (product of visibleProducts(); track product.id; let first = $first) {
+          <article class="home-product">
+            <div class="home-product-image">
+              @if (first) {
+                <img
+                  [ngSrc]="product.image"
+                  width="400"
+                  height="400"
+                  priority
+                  [alt]="product.name"
+                  disableOptimizedSrcset
+                />
+              } @else {
+                <img
+                  [ngSrc]="product.image"
+                  width="400"
+                  height="400"
+                  [alt]="product.name"
+                  disableOptimizedSrcset
+                />
+              }
+              @if (product.bestSeller) {
+                <span>Top vente</span>
+              }
+            </div>
+            <div class="home-product-details">
+              <div class="home-product-copy">
+                <h3>{{ product.name }}</h3>
+                <p>{{ product.description }}</p>
+              </div>
+              <div class="home-product-order">
+                <strong>{{ product.price }} <small>MAD</small></strong>
+                <button
+                  type="button"
+                  [attr.aria-label]="'Ajouter ' + product.name + ' au panier'"
+                  (click)="addProduct(product)"
+                >
+                  <span aria-hidden="true">+</span> Ajouter
+                </button>
+              </div>
+            </div>
+          </article>
+        }
+      </div>
+    } @else {
+      <p class="home-empty-state">Aucun produit dans cette catégorie pour le moment.</p>
+    }
+  </section>
+</div>
+
+<a class="mobile-cart-button" routerLink="/panier">
+  <span>Voir mon panier ({{ cart.itemCount() }})</span>
+  <span aria-hidden="true">→</span>
+</a>

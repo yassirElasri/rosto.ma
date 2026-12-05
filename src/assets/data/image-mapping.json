@@ -1,0 +1,217 @@
+[
+  {
+    "productName": "Salade César",
+    "slug": "salade-cesar",
+    "imagePath": "assets/images/products/salade-cesar.jpg"
+  },
+  {
+    "productName": "Salade Caprice",
+    "slug": "salade-caprice",
+    "imagePath": "assets/images/products/salade-caprice.jpg"
+  },
+  {
+    "productName": "Salade Mexicaine",
+    "slug": "salade-mexicaine",
+    "imagePath": "assets/images/products/salade-mexicaine.jpg"
+  },
+  {
+    "productName": "Salade Niçoise",
+    "slug": "salade-nicoise",
+    "imagePath": "assets/images/products/salade-nicoise.jpg"
+  },
+  {
+    "productName": "Chicken Crispy Plat",
+    "slug": "chicken-crispy-plat",
+    "imagePath": "assets/images/products/chicken-crispy-plat.jpg"
+  },
+  {
+    "productName": "Plat Chawarma",
+    "slug": "plat-chawarma",
+    "imagePath": "assets/images/products/plat-chawarma.jpg"
+  },
+  {
+    "productName": "Pepsi",
+    "slug": "pepsi",
+    "imagePath": "assets/images/products/pepsi.jpg"
+  },
+  {
+    "productName": "Mirinda apple",
+    "slug": "mirinda-apple",
+    "imagePath": "assets/images/products/mirinda-apple.jpg"
+  },
+  {
+    "productName": "Mirinda orange",
+    "slug": "mirinda-orange",
+    "imagePath": "assets/images/products/mirinda-orange.jpg"
+  },
+  {
+    "productName": "Mirinda lemon",
+    "slug": "mirinda-lemon",
+    "imagePath": "assets/images/products/mirinda-lemon.jpg"
+  },
+  {
+    "productName": "7up",
+    "slug": "7up",
+    "imagePath": "assets/images/products/7up.jpg"
+  },
+  {
+    "productName": "Pepsi 0",
+    "slug": "pepsi-0",
+    "imagePath": "assets/images/products/pepsi-0.jpg"
+  },
+  {
+    "productName": "Pizza Fruits De Mer",
+    "slug": "pizza-fruits-de-mer",
+    "imagePath": "assets/images/products/pizza-fruits-de-mer.jpg"
+  },
+  {
+    "productName": "Pizza Quatre Fromages",
+    "slug": "pizza-quatre-fromages",
+    "imagePath": "assets/images/products/pizza-quatre-fromages.jpg"
+  },
+  {
+    "productName": "Pizza Peperoni",
+    "slug": "pizza-peperoni",
+    "imagePath": "assets/images/products/pizza-peperoni.jpg"
+  },
+  {
+    "productName": "Pizza Charcuterie",
+    "slug": "pizza-charcuterie",
+    "imagePath": "assets/images/products/pizza-charcuterie.jpg"
+  },
+  {
+    "productName": "Pizza Au Thon",
+    "slug": "pizza-au-thon",
+    "imagePath": "assets/images/products/pizza-au-thon.jpg"
+  },
+  {
+    "productName": "Pizza Poulet",
+    "slug": "pizza-poulet",
+    "imagePath": "assets/images/products/pizza-poulet.jpg"
+  },
+  {
+    "productName": "Pizza Végétarien",
+    "slug": "pizza-vegetarien",
+    "imagePath": "assets/images/products/pizza-vegetarien.jpg"
+  },
+  {
+    "productName": "Pizza Margarita",
+    "slug": "pizza-margarita",
+    "imagePath": "assets/images/products/pizza-margarita.jpg"
+  },
+  {
+    "productName": "Tacos Nugget",
+    "slug": "tacos-nugget",
+    "imagePath": "assets/images/products/tacos-nugget.jpg"
+  },
+  {
+    "productName": "Tacos Viande Hachée",
+    "slug": "tacos-viande-hachee",
+    "imagePath": "assets/images/products/tacos-viande-hachee.jpg"
+  },
+  {
+    "productName": "Tacos Crispy",
+    "slug": "tacos-crispy",
+    "imagePath": "assets/images/products/tacos-crispy.jpg"
+  },
+  {
+    "productName": "Tacos Cordon Bleu",
+    "slug": "tacos-cordon-bleu",
+    "imagePath": "assets/images/products/tacos-cordon-bleu.jpg"
+  },
+  {
+    "productName": "Tacos Poulet",
+    "slug": "tacos-poulet",
+    "imagePath": "assets/images/products/tacos-poulet.jpg"
+  },
+  {
+    "productName": "Tacos Chawarma",
+    "slug": "tacos-chawarma",
+    "imagePath": "assets/images/products/tacos-chawarma.jpg"
+  },
+  {
+    "productName": "Chawarma Extra",
+    "slug": "chawarma-extra",
+    "imagePath": "assets/images/products/chawarma-extra.jpg"
+  },
+  {
+    "productName": "Chawarma",
+    "slug": "chawarma",
+    "imagePath": "assets/images/products/chawarma.jpg"
+  },
+  {
+    "productName": "Viande Hachée Pita",
+    "slug": "viande-hachee-pita",
+    "imagePath": "assets/images/products/viande-hachee-pita.jpg"
+  },
+  {
+    "productName": "Cordon Bleu Pita",
+    "slug": "cordon-bleu-pita",
+    "imagePath": "assets/images/products/cordon-bleu-pita.jpg"
+  },
+  {
+    "productName": "Crispy Pita",
+    "slug": "crispy-pita",
+    "imagePath": "assets/images/products/crispy-pita.jpg"
+  },
+  {
+    "productName": "Poulet Pita",
+    "slug": "poulet-pita",
+    "imagePath": "assets/images/products/poulet-pita.jpg"
+  },
+  {
+    "productName": "Thon Pita",
+    "slug": "thon-pita",
+    "imagePath": "assets/images/products/thon-pita.jpg"
+  },
+  {
+    "productName": "Tiramisu",
+    "slug": "tiramisu",
+    "imagePath": "assets/images/products/tiramisu.jpg"
+  },
+  {
+    "productName": "Panacotta",
+    "slug": "panacotta",
+    "imagePath": "assets/images/products/panacotta.jpg"
+  },
+  {
+    "productName": "Fraise",
+    "slug": "fraise",
+    "imagePath": "assets/images/products/fraise.jpg"
+  },
+  {
+    "productName": "Avocat",
+    "slug": "avocat",
+    "imagePath": "assets/images/products/avocat.jpg"
+  },
+  {
+    "productName": "Mangue",
+    "slug": "mangue",
+    "imagePath": "assets/images/products/mangue.jpg"
+  },
+  {
+    "productName": "Ananas",
+    "slug": "ananas",
+    "imagePath": "assets/images/products/ananas.jpg"
+  },
+  {
+    "productName": "Panaché",
+    "slug": "panache",
+    "imagePath": "assets/images/products/panache.jpg"
+  },
+  {
+    "productName": "Orange",
+    "slug": "orange",
+    "imagePath": "assets/images/products/orange.jpg"
+  },
+  {
+    "productName": "Banane",
+    "slug": "banane",
+    "imagePath": "assets/images/products/banane.jpg"
+  },
+  {
+    "productName": "Jus Pomme",
+    "slug": "jus-pomme",
+    "imagePath": "assets/images/products/jus-pomme.jpg"
+  }
+]

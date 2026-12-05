@@ -1,0 +1,78 @@
+<div class="menu-landing-page">
+  <section
+    class="storefront-banner section-shell"
+    aria-label="Informations du restaurant"
+  >
+    <div class="storefront-meta">
+      <span>
+        <ng-icon name="lucideMapPin" size="17" strokeWidth="1.8" aria-hidden="true" />
+        Mohammédia, Maroc
+      </span>
+      <span>
+        <ng-icon name="lucideClock" size="17" strokeWidth="1.8" aria-hidden="true" />
+        12h00–02h00
+      </span>
+      <span>
+        <ng-icon name="lucideTruck" size="17" strokeWidth="1.8" aria-hidden="true" />
+        Livraison gratuite
+      </span>
+      <span class="payment-status">
+        <i aria-hidden="true"></i>
+        Paiement à la livraison
+      </span>
+    </div>
+  </section>
+
+  <section class="menu-content section-shell" aria-label="Menu ROSTO">
+    <nav class="category-scroll" aria-label="Catégories du menu">
+      @for (category of categoryNavigation; track category.id) {
+        <button
+          class="category-chip"
+          [class.selected]="activeCategory() === category.id"
+          type="button"
+          [attr.aria-pressed]="activeCategory() === category.id"
+          (click)="selectCategory(category.id)"
+        >
+          <span aria-hidden="true">
+            <ng-icon [name]="category.icon" size="18" strokeWidth="1.8" />
+          </span>{{ category.label }}
+        </button>
+      }
+    </nav>
+
+    <div class="menu-section-heading">
+      <h2 #resultsHeading>{{ activeCategoryName() }}</h2>
+      <span class="result-count">
+        {{ filteredProducts().length }}
+        {{ filteredProducts().length === 1 ? 'article' : 'articles' }}
+      </span>
+    </div>
+
+    @if (filteredProducts().length) {
+      <div class="product-grid menu-grid grid grid-cols-1 gap-4 md:grid-cols-3">
+        @for (product of filteredProducts(); track product.id; let index = $index) {
+          <rosto-product-card
+            [product]="product"
+            [priority]="index < 3"
+            (add)="addProduct($event)"
+          />
+        }
+      </div>
+    } @else {
+      <div class="empty-menu">
+        <span>✳</span>
+        <h3>Aucun produit trouvé</h3>
+        <p>Essayez une autre recherche ou choisissez une autre catégorie.</p>
+        <button class="button button-orange" type="button" (click)="updateSearch('')">
+          Réinitialiser la recherche
+        </button>
+      </div>
+    }
+
+  </section>
+
+  <a class="mobile-cart-button" routerLink="/panier">
+    <span>Voir mon panier ({{ cart.itemCount() }})</span>
+    <span aria-hidden="true">→</span>
+  </a>
+</div>

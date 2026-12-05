@@ -1,0 +1,42 @@
+<article class="product-card">
+  <div class="product-image-wrap">
+    @if (priority()) {
+      <img
+        [ngSrc]="product().image"
+        [alt]="product().name"
+        priority
+        fill
+        disableOptimizedSrcset
+      />
+    } @else {
+      <img
+        [ngSrc]="product().image"
+        [alt]="product().name"
+        loading="lazy"
+        fill
+        disableOptimizedSrcset
+      />
+    }
+    @if (product().bestSeller) {
+      <span class="product-tag">Best-seller</span>
+    }
+    <span class="image-index" aria-hidden="true">ROSTO · {{ product().categoryId }}</span>
+  </div>
+  <div class="product-info">
+    <div class="product-title-row">
+      <h3>{{ product().name }}</h3>
+      <span class="product-price">{{ product().price }} <small>MAD</small></span>
+    </div>
+    <p>{{ product().description }}</p>
+    <div class="product-actions">
+      <div class="quantity-control" aria-label="Choisir la quantité">
+        <button type="button" aria-label="Retirer une unité" (click)="changeQuantity(-1)">−</button>
+        <span aria-live="polite">{{ quantity() }}</span>
+        <button type="button" aria-label="Ajouter une unité" (click)="changeQuantity(1)">+</button>
+      </div>
+      <button class="add-button" type="button" (click)="addToCart()">
+        {{ added() ? 'Ajouté ✓' : 'Ajouter' }}
+      </button>
+    </div>
+  </div>
+</article>

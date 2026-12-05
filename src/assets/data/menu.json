@@ -1,0 +1,526 @@
+{
+  "categories": [
+    {
+      "id": "bestsellers",
+      "name": "Top des ventes",
+      "slug": "top-des-ventes",
+      "icon": "★"
+    },
+    {
+      "id": "salads",
+      "name": "Nos Salades",
+      "slug": "nos-salades",
+      "icon": "◉"
+    },
+    {
+      "id": "pastas",
+      "name": "Pâtes",
+      "slug": "pates",
+      "icon": "♨"
+    },
+    {
+      "id": "plats",
+      "name": "Plats",
+      "slug": "plats",
+      "icon": "♨"
+    },
+    {
+      "id": "drinks",
+      "name": "Boissons",
+      "slug": "boissons",
+      "icon": "◌"
+    },
+    {
+      "id": "pizzas",
+      "name": "Nos Pizzas",
+      "slug": "nos-pizzas",
+      "icon": "◒"
+    },
+    {
+      "id": "tacos",
+      "name": "Nos Tacos",
+      "slug": "nos-tacos",
+      "icon": "▰"
+    },
+    {
+      "id": "shawarma",
+      "name": "Nos Chawarmas",
+      "slug": "nos-chawarmas",
+      "icon": "◈"
+    },
+    {
+      "id": "pita",
+      "name": "Sandwiches Pita",
+      "slug": "sandwiches-pita",
+      "icon": "◐"
+    },
+    {
+      "id": "desserts",
+      "name": "Nos Desserts",
+      "slug": "nos-desserts",
+      "icon": "✳"
+    },
+    {
+      "id": "juices",
+      "name": "Nos Jus",
+      "slug": "nos-jus",
+      "icon": "◉"
+    }
+  ],
+  "products": [
+    {
+      "name": "Salade César",
+      "slug": "salade-cesar",
+      "description": "Laitue, poulet pané, tomates cerises, parmesan, croûtons, basilic, sauce césar",
+      "price": 39,
+      "category": "Nos Salades",
+      "image": "assets/images/products/salade-cesar.jpg"
+    },
+    {
+      "name": "Salade Caprice",
+      "slug": "salade-caprice",
+      "description": "Laitue, tomate, mozzarella, parmesan, tomates cerises, sauce pesto",
+      "price": 34,
+      "category": "Nos Salades",
+      "image": "assets/images/products/salade-caprice.jpg"
+    },
+    {
+      "name": "Salade Mexicaine",
+      "slug": "salade-mexicaine",
+      "description": "Laitue, riz, maïs, œufs durs, thon, tomates cerises, carottes, fromage edam, sauce cocktail",
+      "price": 30,
+      "category": "Nos Salades",
+      "image": "assets/images/products/salade-mexicaine.jpg"
+    },
+    {
+      "name": "Salade Niçoise",
+      "slug": "salade-nicoise",
+      "description": "Laitue, riz, pomme de terre, tomate, betterave, carottes, concombre, tomates cerises, thon, œufs durs, oignon mariné, sauce mayonnaise",
+      "price": 25,
+      "category": "Nos Salades",
+      "image": "assets/images/products/salade-nicoise.jpg"
+    },
+    {
+      "name": "Pâtes Carbonara",
+      "slug": "pates-carbonara",
+      "description": "Pâtes au choix",
+      "price": 35,
+      "category": "Pâtes",
+      "image": "assets/images/products/pates-carbonara.jpg"
+    },
+    {
+      "name": "Poulet Champignons",
+      "slug": "poulet-champignons",
+      "description": "Pâtes au choix",
+      "price": 40,
+      "category": "Pâtes",
+      "image": "assets/images/products/poulet-champignons.jpg"
+    },
+    {
+      "name": "Pâtes au Thon",
+      "slug": "pates-au-thon",
+      "description": "Pâtes au choix",
+      "price": 40,
+      "category": "Pâtes",
+      "image": "assets/images/products/pates-au-thon.jpg"
+    },
+    {
+      "name": "Pâtes Bolognaise",
+      "slug": "pates-bolognaise",
+      "description": "Pâtes au choix",
+      "price": 43,
+      "category": "Pâtes",
+      "image": "assets/images/products/pates-bolognaise.jpg"
+    },
+    {
+      "name": "Pâtes Gambas",
+      "slug": "pates-gambas",
+      "description": "Pâtes au choix",
+      "price": 50,
+      "category": "Pâtes",
+      "image": "assets/images/products/pates-gambas.jpg"
+    },
+    {
+      "name": "Pâtes Fruits de Mer",
+      "slug": "pates-fruits-de-mer",
+      "description": "Pâtes au choix",
+      "price": 60,
+      "category": "Pâtes",
+      "image": "assets/images/products/pates-fruits-de-mer.jpg"
+    },
+    {
+      "name": "Chicken Crispy Plat",
+      "slug": "chicken-crispy-plat",
+      "description": "Poulet pané croustillant, pâtes penne, frites",
+      "price": 50,
+      "category": "Plats",
+      "image": "assets/images/products/chicken-crispy-plat.jpg",
+      "bestSeller": true,
+      "bestSellerRank": 2
+    },
+    {
+      "name": "Plat Chawarma",
+      "slug": "plat-chawarma",
+      "description": "Viande de chawarma, pâtes penne, frites",
+      "price": 50,
+      "category": "Plats",
+      "image": "assets/images/products/plat-chawarma.jpg"
+    },
+    {
+      "name": "Plat Émincé Poulet",
+      "slug": "plat-emince-poulet",
+      "description": "Accompagné de : pâtes, légumes, frites",
+      "price": 50,
+      "category": "Plats",
+      "image": "assets/images/products/plat-emince-poulet.jpg"
+    },
+    {
+      "name": "Plat Cordon Bleu",
+      "slug": "plat-cordon-bleu",
+      "description": "Accompagné de : pâtes, légumes, frites",
+      "price": 55,
+      "category": "Plats",
+      "image": "assets/images/products/plat-cordon-bleu.jpg"
+    },
+    {
+      "name": "Pepsi",
+      "slug": "pepsi",
+      "description": "Pepsi 33cl",
+      "price": 10,
+      "category": "Boissons",
+      "image": "assets/images/products/pepsi.jpg"
+    },
+    {
+      "name": "Mirinda apple",
+      "slug": "mirinda-apple",
+      "description": "Mirinda apple 33cl",
+      "price": 10,
+      "category": "Boissons",
+      "image": "assets/images/products/mirinda-apple.jpg"
+    },
+    {
+      "name": "Mirinda orange",
+      "slug": "mirinda-orange",
+      "description": "Mirinda orange 33cl",
+      "price": 10,
+      "category": "Boissons",
+      "image": "assets/images/products/mirinda-orange.jpg"
+    },
+    {
+      "name": "Mirinda lemon",
+      "slug": "mirinda-lemon",
+      "description": "Mirinda lemon 33cl",
+      "price": 10,
+      "category": "Boissons",
+      "image": "assets/images/products/mirinda-lemon.jpg"
+    },
+    {
+      "name": "7up",
+      "slug": "7up",
+      "description": "7up 33cl",
+      "price": 10,
+      "category": "Boissons",
+      "image": "assets/images/products/7up.jpg"
+    },
+    {
+      "name": "Pepsi 0",
+      "slug": "pepsi-0",
+      "description": "Pepsi 0 33cl",
+      "price": 10,
+      "category": "Boissons",
+      "image": "assets/images/products/pepsi-0.jpg"
+    },
+    {
+      "name": "Pizza Fruits De Mer",
+      "slug": "pizza-fruits-de-mer",
+      "description": "Sauce tomate maison, mozzarella, crevettes, calamar, champignons, origan",
+      "price": 65,
+      "category": "Nos Pizzas",
+      "image": "assets/images/products/pizza-fruits-de-mer.jpg"
+    },
+    {
+      "name": "Pizza Quatre Fromages",
+      "slug": "pizza-quatre-fromages",
+      "description": "Crème fraîche, mozzarella, bleu, edam, parmesan, origan",
+      "price": 45,
+      "category": "Nos Pizzas",
+      "image": "assets/images/products/pizza-quatre-fromages.jpg"
+    },
+    {
+      "name": "Pizza Peperoni",
+      "slug": "pizza-peperoni",
+      "description": "Sauce tomate maison, mozzarella, peperoni, origan",
+      "price": 43,
+      "category": "Nos Pizzas",
+      "image": "assets/images/products/pizza-peperoni.jpg"
+    },
+    {
+      "name": "Pizza Charcuterie",
+      "slug": "pizza-charcuterie",
+      "description": "Sauce tomate maison, mozzarella, jambon de dinde, champignons, maïs, origan",
+      "price": 55,
+      "category": "Nos Pizzas",
+      "image": "assets/images/products/pizza-charcuterie.jpg"
+    },
+    {
+      "name": "Pizza Au Thon",
+      "slug": "pizza-au-thon",
+      "description": "Sauce tomate maison, mozzarella, thon, oignon, olives noires, origan",
+      "price": 45,
+      "category": "Nos Pizzas",
+      "image": "assets/images/products/pizza-au-thon.jpg"
+    },
+    {
+      "name": "Pizza Poulet",
+      "slug": "pizza-poulet",
+      "description": "Crème fraîche, mozzarella, poulet, champignons, origan",
+      "price": 45,
+      "category": "Nos Pizzas",
+      "image": "assets/images/products/pizza-poulet.jpg"
+    },
+    {
+      "name": "Pizza Végétarien",
+      "slug": "pizza-vegetarien",
+      "description": "Sauce tomate maison, mozzarella, légumes grillés, poivron, champignons, origan",
+      "price": 39,
+      "category": "Nos Pizzas",
+      "image": "assets/images/products/pizza-vegetarien.jpg"
+    },
+    {
+      "name": "Pizza Margarita",
+      "slug": "pizza-margarita",
+      "description": "Sauce tomate maison, mozzarella, olives noires, origan",
+      "price": 35,
+      "category": "Nos Pizzas",
+      "image": "assets/images/products/pizza-margarita.jpg"
+    },
+    {
+      "name": "Tacos Nugget",
+      "slug": "tacos-nugget",
+      "description": "Nuggets de poulet, frites, galette de tortilla",
+      "price": 34,
+      "category": "Nos Tacos",
+      "image": "assets/images/products/tacos-nugget.jpg"
+    },
+    {
+      "name": "Tacos Viande Hachée",
+      "slug": "tacos-viande-hachee",
+      "description": "Viande hachée, frites, sauce fromagère, galette de tortilla",
+      "price": 38,
+      "category": "Nos Tacos",
+      "image": "assets/images/products/tacos-viande-hachee.jpg"
+    },
+    {
+      "name": "Tacos Crispy",
+      "slug": "tacos-crispy",
+      "description": "Poulet pané croustillant, frites, galette de tortilla",
+      "price": 36,
+      "category": "Nos Tacos",
+      "image": "assets/images/products/tacos-crispy.jpg"
+    },
+    {
+      "name": "Tacos Cordon Bleu",
+      "slug": "tacos-cordon-bleu",
+      "description": "Cordon bleu de dinde poulet, frites, galette de tortilla",
+      "price": 38,
+      "category": "Nos Tacos",
+      "image": "assets/images/products/tacos-cordon-bleu.jpg"
+    },
+    {
+      "name": "Tacos Poulet",
+      "slug": "tacos-poulet",
+      "description": "Morceaux de poulet, frites, galette de tortilla",
+      "price": 35,
+      "category": "Nos Tacos",
+      "image": "assets/images/products/tacos-poulet.jpg",
+      "bestSeller": true,
+      "bestSellerRank": 1
+    },
+    {
+      "name": "Tacos Chawarma",
+      "slug": "tacos-chawarma",
+      "description": "Viande de chawarma, frites, galette de tortilla",
+      "price": 35,
+      "category": "Nos Tacos",
+      "image": "assets/images/products/tacos-chawarma.jpg",
+      "bestSeller": true,
+      "bestSellerRank": 3
+    },
+    {
+      "name": "Chawarma Extra",
+      "slug": "chawarma-extra",
+      "description": "Viande de chawarma portion extra, pain, condiments, sauce",
+      "price": 35,
+      "category": "Nos Chawarmas",
+      "image": "assets/images/products/chawarma-extra.jpg"
+    },
+    {
+      "name": "Chawarma",
+      "slug": "chawarma",
+      "description": "Viande de chawarma, pain, condiments, sauce",
+      "price": 30,
+      "category": "Nos Chawarmas",
+      "image": "assets/images/products/chawarma.jpg"
+    },
+    {
+      "name": "Chawarma Sans Frites",
+      "slug": "chawarma-sans-frites",
+      "description": "Chawarma sans frites",
+      "price": 25,
+      "category": "Nos Chawarmas",
+      "image": "assets/images/products/chawarma-sans-frites.jpg"
+    },
+    {
+      "name": "Chawarma Fromage",
+      "slug": "chawarma-fromage",
+      "description": "Chawarma fromage",
+      "price": 33,
+      "category": "Nos Chawarmas",
+      "image": "assets/images/products/chawarma-fromage.jpg"
+    },
+    {
+      "name": "Viande Hachée Pita",
+      "slug": "viande-hachee-pita",
+      "description": "Viande hachée, tomate, oignon, salade, maïs, pain maison, sauce pita, fromage cheddar",
+      "price": 35,
+      "category": "Sandwiches Pita",
+      "image": "assets/images/products/viande-hachee-pita.jpg"
+    },
+    {
+      "name": "Cordon Bleu Pita",
+      "slug": "cordon-bleu-pita",
+      "description": "Cordon bleu, tomate, oignon, salade, maïs, pain maison, sauce pita, fromage cheddar",
+      "price": 33,
+      "category": "Sandwiches Pita",
+      "image": "assets/images/products/cordon-bleu-pita.jpg"
+    },
+    {
+      "name": "Crispy Pita",
+      "slug": "crispy-pita",
+      "description": "Poulet pané croustillant, tomate, oignon, salade, maïs, pain maison, sauce pita, fromage cheddar",
+      "price": 30,
+      "category": "Sandwiches Pita",
+      "image": "assets/images/products/crispy-pita.jpg"
+    },
+    {
+      "name": "Poulet Pita",
+      "slug": "poulet-pita",
+      "description": "Morceaux de poulet grillé, tomate, oignon, salade, maïs, pain maison, sauce pita, fromage cheddar",
+      "price": 27,
+      "category": "Sandwiches Pita",
+      "image": "assets/images/products/poulet-pita.jpg"
+    },
+    {
+      "name": "Thon Pita",
+      "slug": "thon-pita",
+      "description": "Thon, tomate, oignon, salade, maïs, pain maison, sauce pita, fromage cheddar",
+      "price": 25,
+      "category": "Sandwiches Pita",
+      "image": "assets/images/products/thon-pita.jpg"
+    },
+    {
+      "name": "Tiramisu",
+      "slug": "tiramisu",
+      "description": "Biscuits cuillères, café, mascarpone, œufs, sucre, cacao en poudre",
+      "price": 17,
+      "category": "Nos Desserts",
+      "image": "assets/images/products/tiramisu.jpg"
+    },
+    {
+      "name": "Panacotta",
+      "slug": "panacotta",
+      "description": "Crème liquide, sucre, gélatine, coulis de fruits rouges",
+      "price": 15,
+      "category": "Nos Desserts",
+      "image": "assets/images/products/panacotta.jpg"
+    },
+    {
+      "name": "Fraise",
+      "slug": "fraise",
+      "description": "Fraises",
+      "price": 20,
+      "category": "Nos Jus",
+      "image": "assets/images/products/fraise.jpg"
+    },
+    {
+      "name": "Avocat",
+      "slug": "avocat",
+      "description": "Avocat, lait",
+      "price": 20,
+      "category": "Nos Jus",
+      "image": "assets/images/products/avocat.jpg"
+    },
+    {
+      "name": "Mangue",
+      "slug": "mangue",
+      "description": "Purée de mangue",
+      "price": 20,
+      "category": "Nos Jus",
+      "image": "assets/images/products/mangue.jpg"
+    },
+    {
+      "name": "Ananas",
+      "slug": "ananas",
+      "description": "Ananas frais pressé",
+      "price": 20,
+      "category": "Nos Jus",
+      "image": "assets/images/products/ananas.jpg"
+    },
+    {
+      "name": "Panaché",
+      "slug": "panache",
+      "description": "Mélange de fruits frais de saison",
+      "price": 20,
+      "category": "Nos Jus",
+      "image": "assets/images/products/panache.jpg"
+    },
+    {
+      "name": "Orange",
+      "slug": "orange",
+      "description": "Oranges pressées",
+      "price": 17,
+      "category": "Nos Jus",
+      "image": "assets/images/products/orange.jpg"
+    },
+    {
+      "name": "Banane",
+      "slug": "banane",
+      "description": "Banane, lait",
+      "price": 15,
+      "category": "Nos Jus",
+      "image": "assets/images/products/banane.jpg"
+    },
+    {
+      "name": "Jus Pomme",
+      "slug": "jus-pomme",
+      "description": "Pomme.",
+      "price": 15,
+      "category": "Nos Jus",
+      "image": "assets/images/products/jus-pomme.jpg"
+    },
+    {
+      "name": "Exotique",
+      "slug": "exotique",
+      "description": "Exotique",
+      "price": 20,
+      "category": "Nos Jus",
+      "image": "assets/images/products/jus-exotique.jpg"
+    },
+    {
+      "name": "Avocat Royale",
+      "slug": "avocat-royale",
+      "description": "Avocat Royale",
+      "price": 25,
+      "category": "Nos Jus",
+      "image": "assets/images/products/jus-avocat-royale.jpg"
+    },
+    {
+      "name": "Zaza3a",
+      "slug": "zaza3a",
+      "description": "Zaza3a",
+      "price": 30,
+      "category": "Nos Jus",
+      "image": "assets/images/products/jus-zaza3a.jpg"
+    }
+  ]
+}

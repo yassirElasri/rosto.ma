@@ -1,0 +1,479 @@
+{
+  "source": "Attached ROSTO menu image",
+  "currency": "DH",
+  "differenceDefinition": "newPrice - currentPrice",
+  "summary": {
+    "productsFoundInImage": 62,
+    "productsInApplication": 43,
+    "productsMatchedAndUpdated": 36,
+    "unmatchedProductsInApplication": 7,
+    "imageProductsMissingFromApplication": 26
+  },
+  "updatedProducts": [
+    {
+      "productName": "Salade César",
+      "imageName": "Salade césar",
+      "category": "Nos Salades",
+      "currentPrice": 55,
+      "newPrice": 39,
+      "difference": -16
+    },
+    {
+      "productName": "Salade Caprice",
+      "imageName": "Salade caprice",
+      "category": "Nos Salades",
+      "currentPrice": 49,
+      "newPrice": 34,
+      "difference": -15
+    },
+    {
+      "productName": "Salade Mexicaine",
+      "imageName": "Salade mexicaine",
+      "category": "Nos Salades",
+      "currentPrice": 45,
+      "newPrice": 30,
+      "difference": -15
+    },
+    {
+      "productName": "Salade Niçoise",
+      "imageName": "Salade niçoise",
+      "category": "Nos Salades",
+      "currentPrice": 40,
+      "newPrice": 25,
+      "difference": -15
+    },
+    {
+      "productName": "Chicken Crispy Plat",
+      "imageName": "Plat Chicken Crispy",
+      "category": "Plats",
+      "currentPrice": 65,
+      "newPrice": 50,
+      "difference": -15
+    },
+    {
+      "productName": "Plat Chawarma",
+      "imageName": "Plat Chawarma",
+      "category": "Plats",
+      "currentPrice": 65,
+      "newPrice": 50,
+      "difference": -15
+    },
+    {
+      "productName": "Pizza Fruits De Mer",
+      "imageName": "Fruits de mer",
+      "category": "Nos Pizzas",
+      "currentPrice": 79,
+      "newPrice": 65,
+      "difference": -14
+    },
+    {
+      "productName": "Pizza Quatre Fromages",
+      "imageName": "Quatre fromage",
+      "category": "Nos Pizzas",
+      "currentPrice": 59,
+      "newPrice": 45,
+      "difference": -14
+    },
+    {
+      "productName": "Pizza Peperoni",
+      "imageName": "Peperoni",
+      "category": "Nos Pizzas",
+      "currentPrice": 58,
+      "newPrice": 43,
+      "difference": -15
+    },
+    {
+      "productName": "Pizza Au Thon",
+      "imageName": "Thon",
+      "category": "Nos Pizzas",
+      "currentPrice": 55,
+      "newPrice": 45,
+      "difference": -10
+    },
+    {
+      "productName": "Pizza Poulet",
+      "imageName": "Poulet",
+      "category": "Nos Pizzas",
+      "currentPrice": 55,
+      "newPrice": 45,
+      "difference": -10
+    },
+    {
+      "productName": "Pizza Végétarien",
+      "imageName": "Végétarien",
+      "category": "Nos Pizzas",
+      "currentPrice": 49,
+      "newPrice": 39,
+      "difference": -10
+    },
+    {
+      "productName": "Pizza Margarita",
+      "imageName": "Margarita",
+      "category": "Nos Pizzas",
+      "currentPrice": 45,
+      "newPrice": 35,
+      "difference": -10
+    },
+    {
+      "productName": "Tacos Nugget",
+      "imageName": "Tacos Nuggets",
+      "category": "Nos Tacos",
+      "currentPrice": 49,
+      "newPrice": 34,
+      "difference": -15,
+      "matchNote": "Singular/plural variation; unique match in the Tacos section."
+    },
+    {
+      "productName": "Tacos Viande Hachée",
+      "imageName": "Tacos Viande hachée",
+      "category": "Nos Tacos",
+      "currentPrice": 49,
+      "newPrice": 38,
+      "difference": -11
+    },
+    {
+      "productName": "Tacos Crispy",
+      "imageName": "Tacos Crispy",
+      "category": "Nos Tacos",
+      "currentPrice": 49,
+      "newPrice": 36,
+      "difference": -13
+    },
+    {
+      "productName": "Tacos Cordon Bleu",
+      "imageName": "Tacos Cordon Bleu",
+      "category": "Nos Tacos",
+      "currentPrice": 49,
+      "newPrice": 38,
+      "difference": -11
+    },
+    {
+      "productName": "Tacos Poulet",
+      "imageName": "Tacos Poulet",
+      "category": "Nos Tacos",
+      "currentPrice": 45,
+      "newPrice": 35,
+      "difference": -10
+    },
+    {
+      "productName": "Tacos Chawarma",
+      "imageName": "Tacos Chawarma",
+      "category": "Nos Tacos",
+      "currentPrice": 45,
+      "newPrice": 35,
+      "difference": -10
+    },
+    {
+      "productName": "Chawarma Extra",
+      "imageName": "Chawarma extra",
+      "category": "Nos Shawarmas",
+      "currentPrice": 48,
+      "newPrice": 35,
+      "difference": -13
+    },
+    {
+      "productName": "Chawarma",
+      "imageName": "Chawarma normal",
+      "category": "Nos Shawarmas",
+      "currentPrice": 40,
+      "newPrice": 30,
+      "difference": -10,
+      "matchNote": "Matched to the standard Chawarma item in the same section."
+    },
+    {
+      "productName": "Viande Hachée Pita",
+      "imageName": "Viande hachée",
+      "category": "Nos Sandwiches Pita",
+      "currentPrice": 45,
+      "newPrice": 35,
+      "difference": -10
+    },
+    {
+      "productName": "Cordon Bleu Pita",
+      "imageName": "Cordon Bleu",
+      "category": "Nos Sandwiches Pita",
+      "currentPrice": 43,
+      "newPrice": 33,
+      "difference": -10
+    },
+    {
+      "productName": "Crispy Pita",
+      "imageName": "Crispy",
+      "category": "Nos Sandwiches Pita",
+      "currentPrice": 40,
+      "newPrice": 30,
+      "difference": -10
+    },
+    {
+      "productName": "Poulet Pita",
+      "imageName": "Poulet",
+      "category": "Nos Sandwiches Pita",
+      "currentPrice": 37,
+      "newPrice": 27,
+      "difference": -10
+    },
+    {
+      "productName": "Thon Pita",
+      "imageName": "Thon",
+      "category": "Nos Sandwiches Pita",
+      "currentPrice": 35,
+      "newPrice": 25,
+      "difference": -10
+    },
+    {
+      "productName": "Tiramisu",
+      "imageName": "Tiramisu",
+      "category": "Nos Desserts",
+      "currentPrice": 25,
+      "newPrice": 17,
+      "difference": -8
+    },
+    {
+      "productName": "Panacotta",
+      "imageName": "Panacotta",
+      "category": "Nos Desserts",
+      "currentPrice": 23,
+      "newPrice": 15,
+      "difference": -8
+    },
+    {
+      "productName": "Fraise",
+      "imageName": "Fraise",
+      "category": "Nos Jus",
+      "currentPrice": 28,
+      "newPrice": 20,
+      "difference": -8
+    },
+    {
+      "productName": "Avocat",
+      "imageName": "Avocat",
+      "category": "Nos Jus",
+      "currentPrice": 28,
+      "newPrice": 20,
+      "difference": -8
+    },
+    {
+      "productName": "Mangue",
+      "imageName": "Mangue",
+      "category": "Nos Jus",
+      "currentPrice": 28,
+      "newPrice": 20,
+      "difference": -8
+    },
+    {
+      "productName": "Ananas",
+      "imageName": "Ananas",
+      "category": "Nos Jus",
+      "currentPrice": 28,
+      "newPrice": 20,
+      "difference": -8
+    },
+    {
+      "productName": "Panaché",
+      "imageName": "Panaché",
+      "category": "Nos Jus",
+      "currentPrice": 28,
+      "newPrice": 20,
+      "difference": -8
+    },
+    {
+      "productName": "Orange",
+      "imageName": "Orange",
+      "category": "Nos Jus",
+      "currentPrice": 25,
+      "newPrice": 17,
+      "difference": -8
+    },
+    {
+      "productName": "Banane",
+      "imageName": "Banane",
+      "category": "Nos Jus",
+      "currentPrice": 23,
+      "newPrice": 15,
+      "difference": -8
+    },
+    {
+      "productName": "Jus Pomme",
+      "imageName": "Pomme",
+      "category": "Nos Jus",
+      "currentPrice": 23,
+      "newPrice": 15,
+      "difference": -8,
+      "matchNote": "Matched to Pomme in the Nos Jus section."
+    }
+  ],
+  "unmatchedApplicationProducts": [
+    {
+      "productName": "Pepsi",
+      "currentPrice": 10,
+      "reason": "No packaged soft drink is listed in the attached image."
+    },
+    {
+      "productName": "Mirinda apple",
+      "currentPrice": 10,
+      "reason": "No packaged soft drink is listed in the attached image."
+    },
+    {
+      "productName": "Mirinda orange",
+      "currentPrice": 10,
+      "reason": "No packaged soft drink is listed in the attached image; Orange is listed under juices."
+    },
+    {
+      "productName": "Mirinda lemon",
+      "currentPrice": 10,
+      "reason": "No packaged soft drink is listed in the attached image."
+    },
+    {
+      "productName": "7up",
+      "currentPrice": 10,
+      "reason": "No packaged soft drink is listed in the attached image."
+    },
+    {
+      "productName": "Pepsi 0",
+      "currentPrice": 10,
+      "reason": "No packaged soft drink is listed in the attached image."
+    },
+    {
+      "productName": "Pizza Charcuterie",
+      "currentPrice": 55,
+      "reason": "No Charcuterie pizza is listed in the attached image."
+    }
+  ],
+  "imageProductsMissingFromApplication": [
+    {
+      "productName": "Mixte",
+      "category": "Nos Sandwiches Pita",
+      "imagePrice": 39
+    },
+    {
+      "productName": "Crevette Crunchy",
+      "category": "Nos Sandwiches Pita",
+      "imagePrice": 39
+    },
+    {
+      "productName": "Chawarma sans frites",
+      "category": "Nos Shawarmas",
+      "imagePrice": 25
+    },
+    {
+      "productName": "Chawarma fromage",
+      "category": "Nos Shawarmas",
+      "imagePrice": 33
+    },
+    {
+      "productName": "Chawarma bowl",
+      "category": "Nos Shawarmas",
+      "imagePrice": 35
+    },
+    {
+      "productName": "Tacos Mexicain",
+      "category": "Nos Tacos",
+      "imagePrice": 37
+    },
+    {
+      "productName": "Tacos Mixte",
+      "category": "Nos Tacos",
+      "imagePrice": 40
+    },
+    {
+      "productName": "Rosto",
+      "category": "Nos Pizzas",
+      "imagePrice": 49
+    },
+    {
+      "productName": "Bolognaise",
+      "category": "Nos Pizzas",
+      "imagePrice": 55
+    },
+    {
+      "productName": "Royal",
+      "category": "Nos Pizzas",
+      "imagePrice": 60
+    },
+    {
+      "productName": "1/4 Poulet rôti",
+      "category": "Nos Poulet Rôti",
+      "imagePrice": 35
+    },
+    {
+      "productName": "1/2 Poulet rôti",
+      "category": "Nos Poulet Rôti",
+      "imagePrice": 70
+    },
+    {
+      "productName": "1 Poulet rôti",
+      "category": "Nos Poulet Rôti",
+      "imagePrice": 130
+    },
+    {
+      "productName": "Plat Emincé Poulet",
+      "category": "Nos Plats",
+      "imagePrice": 50
+    },
+    {
+      "productName": "Plat Cordon Bleu",
+      "category": "Nos Plats",
+      "imagePrice": 55
+    },
+    {
+      "productName": "Pâtes pomodoro",
+      "category": "Nos Pâtes",
+      "imagePrice": 30
+    },
+    {
+      "productName": "Pâtes carbonara",
+      "category": "Nos Pâtes",
+      "imagePrice": 35
+    },
+    {
+      "productName": "Poulet champignons",
+      "category": "Nos Pâtes",
+      "imagePrice": 40
+    },
+    {
+      "productName": "Pâtes au thon",
+      "category": "Nos Pâtes",
+      "imagePrice": 40
+    },
+    {
+      "productName": "Pâtes bolognaise",
+      "category": "Nos Pâtes",
+      "imagePrice": 43
+    },
+    {
+      "productName": "Pâtes gambas",
+      "category": "Nos Pâtes",
+      "imagePrice": 50
+    },
+    {
+      "productName": "Pâtes fruits de mer",
+      "category": "Nos Pâtes",
+      "imagePrice": 60
+    },
+    {
+      "productName": "Salade Rosto",
+      "category": "Nos Salades",
+      "imagePrice": 49
+    },
+    {
+      "productName": "Exotique",
+      "category": "Nos Jus",
+      "imagePrice": 20
+    },
+    {
+      "productName": "Avocat Royale",
+      "category": "Nos Jus",
+      "imagePrice": 25
+    },
+    {
+      "productName": "ZazaZa",
+      "category": "Nos Jus",
+      "imagePrice": 30
+    }
+  ],
+  "notes": [
+    "Only price fields of confidently matched existing products were changed.",
+    "The image's 'Penne · Spaghetti · Tagliatelles' line is a pasta choice note without its own price, so it was not counted as a product.",
+    "All differences are signed as new price minus previous application price."
+  ]
+}

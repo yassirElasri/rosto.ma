@@ -1,0 +1,79 @@
+<section class="page-hero compact-hero">
+  <div class="page-hero-inner">
+    <p class="eyebrow"><span class="eyebrow-line"></span> ON PASSE À TABLE</p>
+    <h1>Dernière <em>étape.</em></h1>
+    <p>Vos coordonnées, et on vous retrouve très vite.</p>
+  </div>
+</section>
+
+<section class="checkout-layout section-shell">
+  @if (cart.items().length) {
+    <form class="checkout-form" [formGroup]="form" (ngSubmit)="placeOrder()" novalidate>
+      <div class="checkout-heading">
+        <span class="step-number">01</span>
+        <div><p class="eyebrow">LIVRAISON</p><h2>Où est-ce qu’on vous trouve ?</h2></div>
+      </div>
+      <label class="form-field">
+        <span>Nom complet</span>
+        <input type="text" formControlName="fullName" autocomplete="name" placeholder="Ex. Amine El Idrissi" />
+        @if (form.controls.fullName.touched && form.controls.fullName.hasError('required')) {
+          <small class="field-error">Votre nom est obligatoire.</small>
+        } @else if (form.controls.fullName.touched && form.controls.fullName.hasError('minlength')) {
+          <small class="field-error">Saisissez au moins 2 caractères.</small>
+        }
+      </label>
+      <label class="form-field">
+        <span>Numéro de téléphone</span>
+        <input type="tel" formControlName="phone" autocomplete="tel" inputmode="tel" placeholder="+212 6 12 34 56 78" />
+        @if (form.controls.phone.touched && form.controls.phone.hasError('required')) {
+          <small class="field-error">Votre numéro est obligatoire.</small>
+        } @else if (form.controls.phone.touched && form.controls.phone.hasError('pattern')) {
+          <small class="field-error">Saisissez un numéro marocain valide (ex. 0612345678).</small>
+        }
+      </label>
+      <label class="form-field">
+        <span>Adresse de livraison</span>
+        <textarea formControlName="address" autocomplete="street-address" rows="3" placeholder="Rue, quartier, repère…"></textarea>
+        @if (form.controls.address.touched && form.controls.address.hasError('required')) {
+          <small class="field-error">Votre adresse est obligatoire.</small>
+        } @else if (form.controls.address.touched && form.controls.address.hasError('minlength')) {
+          <small class="field-error">Ajoutez un peu plus de détails pour la livraison.</small>
+        }
+      </label>
+      <div class="payment-choice">
+        <span class="payment-icon">◉</span>
+        <div><strong>Paiement à la livraison</strong><small>Espèces uniquement · Préparez l’appoint si possible</small></div>
+        <span class="payment-check" aria-label="Sélectionné">✓</span>
+      </div>
+      <button class="button button-orange checkout-submit" type="submit">
+        Commander sur WhatsApp <span aria-hidden="true">↗</span>
+      </button>
+      <p class="whatsapp-note">Votre commande sera envoyée directement à ROSTO pour confirmation.</p>
+    </form>
+
+    <aside class="order-summary checkout-summary">
+      <p class="eyebrow"><span class="eyebrow-line"></span> VOTRE COMMANDE</p>
+      <h2>Le récap’.</h2>
+      @for (item of cart.items(); track item.product.id) {
+        <div class="checkout-item">
+          <span class="checkout-quantity">{{ item.quantity }}×</span>
+          <span>{{ item.product.name }}</span>
+          <strong>{{ item.product.price * item.quantity }} MAD</strong>
+        </div>
+      }
+      <div class="summary-row"><span>Livraison</span><strong class="free-delivery">GRATUITE</strong></div>
+      <div class="summary-total"><span>Total</span><strong>{{ cart.total() }} <small>MAD</small></strong></div>
+      <div class="payment-summary"><span>🚚</span><div><strong>Livraison : GRATUITE</strong><small>À Mohammédia</small></div></div>
+      <div class="payment-summary"><span>💵</span><div><strong>Paiement : À la livraison</strong><small>Espèces uniquement</small></div></div>
+      <a class="text-link edit-cart-link" routerLink="/panier"><span aria-hidden="true">←</span> Modifier le panier</a>
+    </aside>
+  } @else {
+    <div class="empty-cart">
+      <span class="empty-cart-icon">◒</span>
+      <p class="eyebrow"><span class="eyebrow-line"></span> COMMANDE</p>
+      <h2>Votre panier<br />est vide<span class="period">.</span></h2>
+      <p>Choisissez quelques bonnes choses avant de passer commande.</p>
+      <a class="button button-orange" routerLink="/menu">Voir la carte <span aria-hidden="true">↗</span></a>
+    </div>
+  }
+</section>

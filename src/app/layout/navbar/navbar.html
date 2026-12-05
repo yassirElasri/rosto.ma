@@ -1,0 +1,61 @@
+<header class="site-header" [class.is-hidden]="isHidden()">
+  <div class="topline">
+    <span>Mohammédia, Maroc</span>
+    <span><b>Livraison gratuite</b> · Paiement à la livraison</span>
+    <a href="tel:+212661948746">+212 661 94 87 46</a>
+  </div>
+  <nav class="nav-shell" aria-label="Navigation principale">
+    <a class="wordmark" routerLink="/" aria-label="ROSTO, menu" (click)="closeMenu()">
+      <img class="brand-logo nav-brand-logo" src="rosto-logo.png" width="72" height="72" alt="" />
+    </a>
+    <div class="nav-group">
+      <div #searchControl class="nav-search" [class.is-open]="searchOpen()">
+        <button
+          class="nav-search-toggle"
+          type="button"
+          [attr.aria-expanded]="searchOpen()"
+          aria-controls="navbar-search-form"
+          [attr.aria-label]="searchOpen() ? 'Fermer la recherche' : 'Rechercher dans le menu'"
+          (click)="toggleSearch()"
+        >
+          <ng-icon name="lucideSearch" size="20" strokeWidth="1.8" aria-hidden="true" />
+        </button>
+        <form
+          id="navbar-search-form"
+          class="nav-search-form"
+          role="search"
+          [attr.aria-hidden]="!searchOpen()"
+          (submit)="submitSearch($event)"
+        >
+          <input
+            #searchInput
+            type="search"
+            aria-label="Rechercher dans tout le menu"
+            placeholder="Rechercher un plat..."
+            [value]="menuSearch.query()"
+            [attr.tabindex]="searchOpen() ? 0 : -1"
+            (input)="updateSearch(searchInput.value)"
+          />
+        </form>
+      </div>
+      <button
+        class="mobile-menu-toggle"
+        type="button"
+        [attr.aria-expanded]="menuOpen()"
+        aria-controls="primary-links"
+        [attr.aria-label]="menuOpen() ? 'Fermer le menu' : 'Ouvrir le menu'"
+        (click)="toggleMenu()"
+      >
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="primary-links" [class.is-open]="menuOpen()">
+        <a routerLink="/menu" routerLinkActive="active" (click)="closeMenu()">Menu</a>
+        <a routerLink="/contact" routerLinkActive="active" (click)="closeMenu()">Contact</a>
+        <a class="cart-link" routerLink="/panier" routerLinkActive="active" (click)="closeMenu()">
+          <span>Panier</span>
+          <span class="cart-count" aria-label="Articles dans le panier">{{ cart.itemCount() }}</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+</header>

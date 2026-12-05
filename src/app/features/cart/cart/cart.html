@@ -1,0 +1,57 @@
+<section class="page-hero compact-hero">
+  <div class="page-hero-inner">
+    <p class="eyebrow"><span class="eyebrow-line"></span> C’EST PRESQUE PRÊT</p>
+    <h1>Votre <em>panier.</em></h1>
+    <p>Un dernier coup d’œil avant de vous régaler.</p>
+  </div>
+</section>
+
+<section class="cart-layout section-shell">
+  @if (cart.items().length) {
+    <div class="cart-items">
+      <div class="cart-list-heading">
+        <h2>Dans le sac <span>({{ cart.itemCount() }})</span></h2>
+        <button class="remove-all" type="button" (click)="cart.clearCart()">Tout vider</button>
+      </div>
+      @for (item of cart.items(); track item.product.id) {
+        <article class="cart-row">
+          <img [src]="item.product.image" [alt]="item.product.name" width="120" height="100" />
+          <div class="cart-item-copy">
+            <h3>{{ item.product.name }}</h3>
+            <p>{{ item.product.description }}</p>
+            <strong>{{ item.product.price }} MAD <small>/ pièce</small></strong>
+          </div>
+          <div class="cart-row-actions">
+            <div class="quantity-control">
+              <button type="button" [attr.aria-label]="'Retirer une unité de ' + item.product.name" (click)="cart.updateQuantity(item.product.id, item.quantity - 1)">−</button>
+              <span aria-live="polite">{{ item.quantity }}</span>
+              <button type="button" [attr.aria-label]="'Ajouter une unité de ' + item.product.name" (click)="cart.updateQuantity(item.product.id, item.quantity + 1)">+</button>
+            </div>
+            <strong class="row-total">{{ item.product.price * item.quantity }} MAD</strong>
+            <button class="remove-item" type="button" [attr.aria-label]="'Supprimer ' + item.product.name" (click)="cart.removeFromCart(item.product.id)">Supprimer</button>
+          </div>
+        </article>
+      }
+      <a class="text-link continue-link" routerLink="/menu"><span aria-hidden="true">←</span> Continuer mes achats</a>
+    </div>
+
+    <aside class="order-summary">
+      <p class="eyebrow"><span class="eyebrow-line"></span> RÉCAPITULATIF</p>
+      <h2>La note, sans surprise.</h2>
+      <div class="summary-row"><span>Sous-total</span><strong>{{ cart.subtotal() }} MAD</strong></div>
+      <div class="summary-row"><span>Livraison</span><strong class="free-delivery">GRATUITE</strong></div>
+      <div class="summary-total"><span>Total à payer</span><strong>{{ cart.total() }} <small>MAD</small></strong></div>
+      <p class="cash-note"><span>▣</span> Paiement en espèces à la livraison</p>
+      <a class="button button-orange summary-button" routerLink="/commande">Passer à la commande <span aria-hidden="true">↗</span></a>
+      <div class="secure-note"><span>✓</span> Commande confirmée directement avec ROSTO sur WhatsApp.</div>
+    </aside>
+  } @else {
+    <div class="empty-cart">
+      <span class="empty-cart-icon">◒</span>
+      <p class="eyebrow"><span class="eyebrow-line"></span> IL MANQUE QUELQUE CHOSE</p>
+      <h2>Votre panier<br />est tout léger<span class="period">.</span></h2>
+      <p>On a de quoi arranger ça. Jetez un œil à la carte et trouvez votre prochain favori.</p>
+      <a class="button button-orange" routerLink="/menu">Explorer la carte <span aria-hidden="true">↗</span></a>
+    </div>
+  }
+</section>

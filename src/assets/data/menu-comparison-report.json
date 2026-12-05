@@ -1,0 +1,113 @@
+{
+  "source": "Livraison ROSTO à Mohammédia _ Glovo.html",
+  "sourceCategoryCount": 10,
+  "appCategoryCount": 10,
+  "categories": [
+    {
+      "category": "Top des ventes",
+      "glovoProductCount": 3,
+      "appProductCount": 3,
+      "missingProducts": [],
+      "unexpectedProducts": [],
+      "productOrderMatches": true
+    },
+    {
+      "category": "Nos Salades",
+      "glovoProductCount": 4,
+      "appProductCount": 4,
+      "missingProducts": [],
+      "unexpectedProducts": [],
+      "productOrderMatches": true
+    },
+    {
+      "category": "Plats",
+      "glovoProductCount": 2,
+      "appProductCount": 2,
+      "missingProducts": [],
+      "unexpectedProducts": [],
+      "productOrderMatches": true
+    },
+    {
+      "category": "Boissons",
+      "glovoProductCount": 6,
+      "appProductCount": 6,
+      "missingProducts": [],
+      "unexpectedProducts": [],
+      "productOrderMatches": true
+    },
+    {
+      "category": "Nos Pizzas",
+      "glovoProductCount": 8,
+      "appProductCount": 8,
+      "missingProducts": [],
+      "unexpectedProducts": [],
+      "productOrderMatches": true
+    },
+    {
+      "category": "Nos Tacos",
+      "glovoProductCount": 6,
+      "appProductCount": 6,
+      "missingProducts": [],
+      "unexpectedProducts": [],
+      "productOrderMatches": true
+    },
+    {
+      "category": "Nos Chawarmas",
+      "glovoProductCount": 2,
+      "appProductCount": 2,
+      "missingProducts": [],
+      "unexpectedProducts": [],
+      "productOrderMatches": true
+    },
+    {
+      "category": "Sandwiches Pita",
+      "glovoProductCount": 5,
+      "appProductCount": 5,
+      "missingProducts": [],
+      "unexpectedProducts": [],
+      "productOrderMatches": true
+    },
+    {
+      "category": "Nos Desserts",
+      "glovoProductCount": 2,
+      "appProductCount": 2,
+      "missingProducts": [],
+      "unexpectedProducts": [],
+      "productOrderMatches": true
+    },
+    {
+      "category": "Nos Jus",
+      "glovoProductCount": 8,
+      "appProductCount": 8,
+      "missingProducts": [],
+      "unexpectedProducts": [],
+      "productOrderMatches": true
+    }
+  ],
+  "sourceCategoryOrder": [
+    "Top des ventes",
+    "Nos Salades",
+    "Plats",
+    "Boissons",
+    "Nos Pizzas",
+    "Nos Tacos",
+    "Nos Chawarmas",
+    "Sandwiches Pita",
+    "Nos Desserts",
+    "Nos Jus"
+  ],
+  "appCategoryOrder": [
+    "Top des ventes",
+    "Nos Salades",
+    "Plats",
+    "Boissons",
+    "Nos Pizzas",
+    "Nos Tacos",
+    "Nos Chawarmas",
+    "Sandwiches Pita",
+    "Nos Desserts",
+    "Nos Jus"
+  ],
+  "allCategoriesMatch": true,
+  "allProductsMatch": true
+}
