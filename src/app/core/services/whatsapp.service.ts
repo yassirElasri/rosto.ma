@@ -1,7 +1,7 @@
 import { Injectable } from '@angular/core';
 import { CartItem, CustomerDetails } from '../models/menu.model';
 
-const WHATSAPP_NUMBER = '212661948746';
+const WHATSAPP_NUMBER = '212704884177';
 
 @Injectable({ providedIn: 'root' })
 export class WhatsAppService {
@@ -9,30 +9,24 @@ export class WhatsAppService {
     const products = items
       .map(
         ({ product, quantity }) =>
-          `- ${product.name}\n  Prix : ${product.price} MAD\n  Quantité : ${quantity}`,
+          `- ${product.name}  Prix : ${product.price} MAD  Quantité : ${quantity}`,
       )
       .join('\n\n');
 
     const message = [
       '🍔 Nouvelle commande ROSTO',
+      `Nom : ${customer.fullName}`,
+      'Téléphone :' + customer.phone,
+      'Adresse :' + customer.address,
       '',
       'Produits :',
       '',
       products,
       '',
-      `Total : ${total} MAD`,
-      '',
       'Livraison : GRATUITE',
       '',
-      `Nom : ${customer.fullName}`,
+      `Total : ${total} MAD`,
       '',
-      'Téléphone :',
-      customer.phone,
-      '',
-      'Adresse :',
-      customer.address,
-      '',
-      'Merci.',
     ].join('\n');
 
     return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;

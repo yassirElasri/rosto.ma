@@ -18,7 +18,7 @@ describe('WhatsAppService', () => {
     );
     const message = url.searchParams.get('text') ?? '';
 
-    expect(url.origin + url.pathname).toBe('https://wa.me/212661948746');
+    expect(url.origin + url.pathname).toBe('https://wa.me/212704884177');
     expect(message).toContain('🍔 Nouvelle commande ROSTO');
     expect(message).toContain(`- ${product.name}\n  Prix : ${product.price} MAD\n  Quantité : 2`);
     expect(message).toContain(`Total : ${product.price * 2} MAD`);
