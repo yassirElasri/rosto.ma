@@ -9,15 +9,15 @@ export class WhatsAppService {
     const products = items
       .map(
         ({ product, quantity }) =>
-          `- ${product.name}  Prix : ${product.price} MAD  Quantité : ${quantity}`,
+          `- ${product.name} / Quantité : ${quantity}`,
       )
       .join('\n\n');
 
     const message = [
       '🍔 Nouvelle commande ROSTO',
       `Nom : ${customer.fullName}`,
-      'Téléphone :' + customer.phone,
-      'Adresse :' + customer.address,
+      'Téléphone : ' + customer.phone,
+      'Adresse : ' + customer.address,
       '',
       'Produits :',
       '',

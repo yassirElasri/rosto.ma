@@ -28,7 +28,7 @@ export class Checkout {
     }),
     address: new FormControl('', {
       nonNullable: true,
-      validators: [Validators.required, Validators.minLength(8)],
+      validators: [Validators.required, Validators.minLength(4)],
     }),
   });
 
@@ -39,6 +39,7 @@ export class Checkout {
     }
 
     const details = this.form.getRawValue();
+    localStorage.removeItem('rosto-cart');
     this.whatsapp.sendOrder(this.cart.items(), this.cart.total(), {
       fullName: details.fullName.trim(),
       phone: details.phone.trim(),
