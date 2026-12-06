@@ -14,7 +14,7 @@ export class WhatsAppService {
       .join('\n\n');
 
     const message = [
-      '🍔 Nouvelle commande ROSTO',
+      'Nouvelle commande ROSTO',
       `Nom : ${customer.fullName}`,
       'Téléphone : ' + customer.phone,
       'Adresse : ' + customer.address,
