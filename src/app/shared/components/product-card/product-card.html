@@ -56,3 +56,63 @@
     </div>
   </div>
 </article>
+
+<dialog
+  #customizationDialog
+  class="taco-dialog"
+  aria-labelledby="taco-dialog-title"
+  (click)="closeCustomization()"
+>
+  <div class="taco-dialog-panel" role="document" (click)="$event.stopPropagation()">
+    <div class="taco-dialog-header">
+      <div>
+        <p class="taco-dialog-eyebrow">Personnaliser</p>
+        <h2 id="taco-dialog-title">{{ product().name }}</h2>
+      </div>
+      <button type="button" class="dialog-close" aria-label="Fermer" (click)="closeCustomization()">×</button>
+    </div>
+
+    <fieldset class="sauce-fieldset">
+      <legend>Choisissez vos sauces</legend>
+      <p>Plusieurs choix possibles</p>
+      <div class="sauce-grid">
+        @for (sauce of sauceOptions; track sauce) {
+          <label class="sauce-option" [class.is-selected]="selectedSauces().includes(sauce)">
+            <input
+              type="checkbox"
+              [checked]="selectedSauces().includes(sauce)"
+              (change)="toggleSauce(sauce)"
+            />
+            <span>{{ sauce }}</span>
+          </label>
+        }
+      </div>
+    </fieldset>
+
+    <fieldset class="option-fieldset">
+      <legend>Option</legend>
+      <label class="mozzarella-option" [class.is-selected]="mozzarellaGratinee()">
+        <input
+          type="checkbox"
+          [checked]="mozzarellaGratinee()"
+          (change)="toggleMozzarella()"
+        />
+        <span>
+          <strong>Mozzarella gratinée sur le dessus</strong>
+          <small>+10,00 MAD</small>
+        </span>
+      </label>
+    </fieldset>
+
+    <div class="customization-footer">
+      <div class="quantity-control customization-quantity" aria-label="Choisir la quantité">
+        <button type="button" aria-label="Retirer une unité" (click)="changeQuantity(-1)">−</button>
+        <span aria-live="polite">{{ quantity() }}</span>
+        <button type="button" aria-label="Ajouter une unité" (click)="changeQuantity(1)">+</button>
+      </div>
+      <button type="button" class="add-button customization-add" (click)="addCustomizedToCart()">
+        Ajouter au panier — {{ customizedTotal() }} MAD
+      </button>
+    </div>
+  </div>
+</dialog>

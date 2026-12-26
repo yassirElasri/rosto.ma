@@ -7,17 +7,27 @@ const WHATSAPP_NUMBER = '212704884177';
 export class WhatsAppService {
   orderUrl(items: CartItem[], total: number, customer: CustomerDetails): string {
     const products = items
-      .map(
-        ({ product, quantity }) =>
-          `- ${product.name} / Quantité : ${quantity}`,
-      )
+      .map(({ product, quantity, customization, unitPrice }) => {
+        const lines = [`- ${product.name}`, `  Prix : ${unitPrice} MAD`, `  Quantité : ${quantity}`];
+        if (customization) {
+          lines.push(
+            `  Sauces : ${customization.sauces.length ? customization.sauces.join(', ') : 'Sans sauce'}`,
+          );
+          if (customization.mozzarellaGratinee) {
+            lines.push('  Option : Mozzarella gratinée sur le dessus (+10 MAD)');
+          }
+        }
+        return lines.join('\n');
+      })
       .join('\n\n');
 
     const message = [
-      'Nouvelle commande ROSTO',
+      '🍔 Nouvelle commande ROSTO',
       `Nom : ${customer.fullName}`,
-      'Téléphone : ' + customer.phone,
-      'Adresse : ' + customer.address,
+      'Téléphone :',
+      customer.phone,
+      'Adresse :',
+      customer.address,
       '',
       'Produits :',
       '',

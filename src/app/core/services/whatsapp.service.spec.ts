@@ -7,7 +7,9 @@ describe('WhatsAppService', () => {
   it('builds an encoded order message with products, delivery, and customer details', () => {
     const service = TestBed.inject(WhatsAppService);
     const product = MENU_PRODUCTS[0];
-    const items: CartItem[] = [{ product, quantity: 2 }];
+    const items: CartItem[] = [
+      { key: product.id, product, quantity: 2, unitPrice: product.price },
+    ];
 
     const url = new URL(
       service.orderUrl(items, product.price * 2, {

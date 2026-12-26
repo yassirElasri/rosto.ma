@@ -16,8 +16,16 @@ export interface MenuProduct {
 }
 
 export interface CartItem {
+  key: string;
   product: MenuProduct;
   quantity: number;
+  customization?: ProductCustomization;
+  unitPrice: number;
+}
+
+export interface ProductCustomization {
+  sauces: string[];
+  mozzarellaGratinee: boolean;
 }
 
 export interface CustomerDetails {

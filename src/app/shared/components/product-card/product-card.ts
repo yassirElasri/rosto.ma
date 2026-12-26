@@ -2,6 +2,7 @@ import { DOCUMENT, NgOptimizedImage } from '@angular/common';
 import {
   ChangeDetectionStrategy,
   Component,
+  computed,
   DestroyRef,
   ElementRef,
   inject,
@@ -24,6 +25,17 @@ export class ProductCard {
   readonly priority = input(false);
   readonly quantity = signal(1);
   readonly addState = signal<'idle' | 'adding' | 'added'>('idle');
+  readonly sauceOptions = ['Algerian', 'Andalusian', 'Barbecue', 'Biggy'];
+  readonly selectedSauces = signal<string[]>([]);
+  readonly mozzarellaGratinee = signal(false);
+  readonly customizedUnitPrice = computed(
+    () => this.product().price + (this.mozzarellaGratinee() ? 10 : 0),
+  );
+  readonly customizedTotal = computed(
+    () => this.customizedUnitPrice() * this.quantity(),
+  );
+  private readonly customizationDialog =
+    viewChild<ElementRef<HTMLDialogElement>>('customizationDialog');
   private readonly cart = inject(CartStore);
   private readonly document = inject(DOCUMENT);
   private readonly destroyRef = inject(DestroyRef);
@@ -54,8 +66,63 @@ export class ProductCard {
       return;
     }
 
+    if (this.product().categoryId === 'tacos') {
+      this.openCustomization();
+      return;
+    }
+
+    this.addSimpleProductToCart();
+  }
+
+  openCustomization(): void {
+    this.selectedSauces.set([]);
+    this.mozzarellaGratinee.set(false);
+    this.quantity.set(1);
+    this.customizationDialog()?.nativeElement.showModal();
+  }
+
+  closeCustomization(): void {
+    this.customizationDialog()?.nativeElement.close();
+  }
+
+  toggleSauce(sauce: string): void {
+    this.selectedSauces.update((selected) =>
+      selected.includes(sauce)
+        ? selected.filter((item) => item !== sauce)
+        : [...selected, sauce],
+    );
+  }
+
+  toggleMozzarella(): void {
+    this.mozzarellaGratinee.update((selected) => !selected);
+  }
+
+  addCustomizedToCart(): void {
+    if (this.addState() === 'adding') {
+      return;
+    }
+
+    this.closeCustomization();
+    this.addToCartWithCustomization();
+  }
+
+  private addSimpleProductToCart(): void {
     const product = this.product();
     const quantity = this.quantity();
+    this.startAddAnimation(() => this.cart.addToCart(product, quantity));
+  }
+
+  private addToCartWithCustomization(): void {
+    const product = this.product();
+    const quantity = this.quantity();
+    const customization = {
+      sauces: this.selectedSauces(),
+      mozzarellaGratinee: this.mozzarellaGratinee(),
+    };
+    this.startAddAnimation(() => this.cart.addToCart(product, quantity, customization));
+  }
+
+  private startAddAnimation(add: () => void): void {
     const view = this.document.defaultView;
 
     if (view && this.addedResetTimer) {
@@ -64,7 +131,7 @@ export class ProductCard {
 
     this.addState.set('adding');
     void this.animateToCart().then(() => {
-      this.cart.addToCart(product, quantity);
+      add();
       if (this.destroyed) {
         return;
       }

@@ -51,4 +51,24 @@ describe('CartStore', () => {
     expect(cart.items()[0].product.price).toBe(product.price);
     expect(cart.itemCount()).toBe(2);
   });
+
+  it('keeps taco customizations separate and includes the mozzarella price', () => {
+    const taco = MENU_PRODUCTS.find((product) => product.categoryId === 'tacos');
+    expect(taco).toBeDefined();
+    if (!taco) {
+      return;
+    }
+
+    cart.addToCart(taco, 1, {
+      sauces: ['Algerian', 'Barbecue'],
+      mozzarellaGratinee: true,
+    });
+    cart.addToCart(taco, 1, {
+      sauces: ['Andalusian'],
+      mozzarellaGratinee: false,
+    });
+
+    expect(cart.items().length).toBe(2);
+    expect(cart.subtotal()).toBe(taco.price * 2 + 10);
+  });
 });
